@@ -22,7 +22,7 @@
 
                 <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
                     <a
-                        href="#bio"
+                        href="#spotify"
                         class="inline-flex items-center justify-center rounded-full bg-red-500 px-7 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-white transition hover:bg-red-400"
                         >Escuchar ahora</a
                     >
@@ -181,6 +181,7 @@
                     </a>
                 </div>
                 <iframe
+                    id="spotify"
                     title="Spotify Embed"
                     data-testid="embed-iframe"
                     style="border-radius:12px"
